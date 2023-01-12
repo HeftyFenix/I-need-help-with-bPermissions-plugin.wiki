@@ -1,0 +1,1 @@
+I'm new to making Minecraft servers, now I'm using the Aternos website putting some plugins, but I'm having extreme difficulty using the bPermissions plugin. I wanted to make the members teleport between npc's to reach the world but I'm not succeeding, could someone help me?
